@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Recommendations</title>
+</head>
+<body>
+    <h2>🎧 Recommended Songs</h2>
+    <ul>
+        {% for song in tables %}
+        <li>{{ song[0] }} - {{ song[1] }} ({{ song[2] }})</li>
+        {% endfor %}
+    </ul>
+    <a href="/">Go Back</a>
+</body>
+</html>

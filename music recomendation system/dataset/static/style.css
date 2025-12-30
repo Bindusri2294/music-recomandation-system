@@ -1,0 +1,18 @@
+body {
+    background-color: #121212;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+form {
+    margin-top: 50px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #1db954;
+    border: none;
+    color: black;
+    font-size: 16px;
+}
